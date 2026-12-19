@@ -76,5 +76,6 @@ window.EVENTO = {
     { codigo: "t2r6", nombre: "Tía Rosa",       lugares: 1, telefono: "" },
     { codigo: "k9m4", nombre: "Carlos y Ana",   lugares: 2, telefono: "" },
     { codigo: "s3v7", nombre: "Sofía Ramírez",  lugares: 2, telefono: "" },
+    { codigo: "v7l2", nombre: "Victoria López", lugares: 2, telefono: "" },
   ],
 };
